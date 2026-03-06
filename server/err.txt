@@ -1,0 +1,11 @@
+Error
+    at UnknownErrorExceptionClosure (C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:443:37)
+    at Object.<anonymous> (C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:446:2)
+    at __w_pdfjs_require__ (C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:45:30)
+    at Object.<anonymous> (C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:7939:23)
+    at __w_pdfjs_require__ (C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:45:30)
+    at C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:88:18
+    at C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:91:10
+    at webpackUniversalModuleDefinition (C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:18:20)
+    at Object.<anonymous> (C:\Users\HP\Downloads\Interview-Simulator\server\node_modules\pdf-parse\lib\pdf.js\v1.10.100\build\pdf.js:25:3)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
